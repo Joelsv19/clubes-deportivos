@@ -1,0 +1,22 @@
+@model Club
+
+<div class="mb-3">
+    <label asp-for="Nombre" class="form-label"></label>
+    <input asp-for="Nombre" class="form-control" autocomplete="organization" maxlength="100" required />
+    <span asp-validation-for="Nombre" class="text-danger"></span>
+</div>
+<div class="mb-3">
+    <label asp-for="Deporte" class="form-label"></label>
+    <input asp-for="Deporte" class="form-control" maxlength="80" required />
+    <span asp-validation-for="Deporte" class="text-danger"></span>
+</div>
+<div class="mb-3">
+    <label asp-for="Ubicacion" class="form-label"></label>
+    <input asp-for="Ubicacion" class="form-control" maxlength="150" required />
+    <span asp-validation-for="Ubicacion" class="text-danger"></span>
+</div>
+<div class="mb-3">
+    <label asp-for="FechaFundacion" class="form-label"></label>
+    <input asp-for="FechaFundacion" class="form-control" min="1000-01-01" max="9999-12-31" required />
+    <span asp-validation-for="FechaFundacion" class="text-danger"></span>
+</div>

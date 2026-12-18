@@ -1,0 +1,12 @@
+@model Miembro
+@{
+    ViewData["Title"] = "Eliminar miembro";
+}
+
+<h1 class="h3 mb-3">Eliminar miembro</h1>
+<partial name="_Resumen" model="Model" />
+<p>¿Confirmas que deseas eliminar este miembro?</p>
+<form asp-action="Eliminar" asp-route-id="@Model.MiembroId" method="post">
+    <button type="submit" class="btn btn-danger">Confirmar eliminación</button>
+    <a class="btn btn-outline-secondary" asp-action="Index">Cancelar</a>
+</form>

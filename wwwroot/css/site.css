@@ -1,0 +1,15 @@
+.formulario {
+    max-width: 34rem;
+}
+
+.resumen {
+    max-width: 48rem;
+}
+
+.input-validation-error {
+    border-color: var(--bs-danger);
+}
+
+.table td {
+    overflow-wrap: anywhere;
+}

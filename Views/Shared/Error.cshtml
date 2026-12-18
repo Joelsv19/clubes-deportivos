@@ -1,0 +1,25 @@
+@model int
+@{
+    ViewData["Title"] = "Error";
+}
+
+@if (Model == 404)
+{
+    <h1 class="h3">Página o registro no encontrado</h1>
+}
+else if (Model == 400)
+{
+    <h1 class="h3">Solicitud no válida</h1>
+    <p>Vuelve a abrir la página e inténtalo otra vez.</p>
+}
+else if (Model == 500)
+{
+    <h1 class="h3">No se pudo completar la operación</h1>
+    <p>Si el problema continúa, revisa que MariaDB esté en ejecución y que la conexión esté configurada.</p>
+}
+else
+{
+    <h1 class="h3">No se pudo abrir la página</h1>
+}
+
+<a class="btn btn-outline-secondary" asp-controller="Clubes" asp-action="Index">Volver a clubes</a>

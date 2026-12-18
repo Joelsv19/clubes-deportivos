@@ -1,0 +1,14 @@
+@model Miembro
+
+<dl class="row resumen">
+    <dt class="col-sm-4">Nombre</dt>
+    <dd class="col-sm-8">@Model.Nombre</dd>
+    <dt class="col-sm-4">Apellido</dt>
+    <dd class="col-sm-8">@Model.Apellido</dd>
+    <dt class="col-sm-4">Correo electrónico</dt>
+    <dd class="col-sm-8">@Model.Email</dd>
+    <dt class="col-sm-4">Teléfono</dt>
+    <dd class="col-sm-8">@Model.Telefono</dd>
+    <dt class="col-sm-4">Club</dt>
+    <dd class="col-sm-8">@Model.Club?.Nombre</dd>
+</dl>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>@ViewData["Title"] | Clubes deportivos</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+<body>
+    <header class="border-bottom bg-light">
+        <nav class="navbar navbar-expand container flex-wrap" aria-label="Navegación principal">
+            <a class="navbar-brand fw-semibold" asp-controller="Clubes" asp-action="Index">Clubes deportivos</a>
+            <div class="navbar-nav flex-row gap-3">
+                <a class="nav-link" asp-controller="Clubes" asp-action="Index">Clubes</a>
+                <a class="nav-link" asp-controller="Miembros" asp-action="Index">Miembros</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container py-4">
+        @if (TempData["Mensaje"] is string mensaje)
+        {
+            <p class="alert alert-success" role="status">@mensaje</p>
+        }
+
+        @RenderBody()
+    </main>
+</body>
+</html>

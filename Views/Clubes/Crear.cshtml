@@ -1,0 +1,11 @@
+@model Club
+@{
+    ViewData["Title"] = "Registrar club";
+}
+
+<h1 class="h3 mb-3">Registrar club</h1>
+<form asp-action="Crear" method="post" class="formulario" novalidate>
+    <partial name="_Campos" model="Model" />
+    <button type="submit" class="btn btn-primary">Registrar</button>
+    <a class="btn btn-outline-secondary" asp-action="Index">Cancelar</a>
+</form>

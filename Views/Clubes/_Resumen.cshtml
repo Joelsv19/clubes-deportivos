@@ -1,0 +1,12 @@
+@model Club
+
+<dl class="row resumen">
+    <dt class="col-sm-4">Nombre</dt>
+    <dd class="col-sm-8">@Model.Nombre</dd>
+    <dt class="col-sm-4">Deporte</dt>
+    <dd class="col-sm-8">@Model.Deporte</dd>
+    <dt class="col-sm-4">Ubicación</dt>
+    <dd class="col-sm-8">@Model.Ubicacion</dd>
+    <dt class="col-sm-4">Fecha de fundación</dt>
+    <dd class="col-sm-8">@Model.FechaFundacion?.ToString("dd/MM/yyyy")</dd>
+</dl>

@@ -1,0 +1,9 @@
+@model Miembro
+@{
+    ViewData["Title"] = "Detalles del miembro";
+}
+
+<h1 class="h3 mb-3">Detalles del miembro</h1>
+<partial name="_Resumen" model="Model" />
+<a class="btn btn-primary" asp-action="Editar" asp-route-id="@Model.MiembroId">Editar</a>
+<a class="btn btn-outline-secondary" asp-action="Index">Volver</a>

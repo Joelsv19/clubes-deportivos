@@ -1,0 +1,22 @@
+@model Miembro
+@{
+    ViewData["Title"] = "Registrar miembro";
+}
+
+<h1 class="h3 mb-3">Registrar miembro</h1>
+
+@if (!(bool)ViewBag.HayClubes)
+{
+    <p class="alert alert-info">
+        <a asp-controller="Clubes" asp-action="Crear" class="alert-link">Registra un club</a> para poder agregar miembros.
+    </p>
+    <a class="btn btn-outline-secondary" asp-action="Index">Volver</a>
+}
+else
+{
+    <form asp-action="Crear" method="post" class="formulario" novalidate>
+        <partial name="_Campos" model="Model" />
+        <button type="submit" class="btn btn-primary">Registrar</button>
+        <a class="btn btn-outline-secondary" asp-action="Index">Cancelar</a>
+    </form>
+}

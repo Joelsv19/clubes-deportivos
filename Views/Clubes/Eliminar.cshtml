@@ -1,0 +1,21 @@
+@model Club
+@{
+    ViewData["Title"] = "Eliminar club";
+}
+
+<h1 class="h3 mb-3">Eliminar club</h1>
+<partial name="_Resumen" model="Model" />
+
+@if ((bool)ViewBag.TieneMiembros)
+{
+    <p class="alert alert-warning" role="alert">El club tiene miembros asociados y no se puede eliminar.</p>
+    <a class="btn btn-outline-secondary" asp-action="Index">Volver</a>
+}
+else
+{
+    <p>¿Confirmas que deseas eliminar este club?</p>
+    <form asp-action="Eliminar" asp-route-id="@Model.ClubId" method="post">
+        <button type="submit" class="btn btn-danger">Confirmar eliminación</button>
+        <a class="btn btn-outline-secondary" asp-action="Index">Cancelar</a>
+    </form>
+}
